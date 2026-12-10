@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muhammad Dawood Tahir · AI Researcher & Full-Stack Engineer</title>
+<meta name="description" content="Muhammad Dawood Tahir: AI researcher working on trustworthy and explainable NLP, and full-stack software engineer building deployed AI systems.">
+<meta property="og:title" content="Muhammad Dawood Tahir · AI Researcher & Full-Stack Engineer">
+<meta property="og:description" content="Trustworthy and explainable NLP research, and production AI systems.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ibnetahirr.github.io/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top">M. Dawood Tahir</a>
+    <nav>
+      <a href="#research">Research</a>
+      <a href="#engineering">Engineering</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero wrap">
+  <p class="eyebrow">AI Researcher · Full-Stack Software Engineer</p>
+  <h1>Muhammad Dawood Tahir</h1>
+  <p class="lead">I study whether AI systems can be trusted to explain themselves, and I build the production software that puts AI in front of real users. My research focuses on <strong>faithful explanations in NLP</strong>: when a language model flags a job advert as a scam and says why, does that reason reflect what actually drove its decision?</p>
+  <div class="cta">
+    <a class="btn primary" href="#research">View research</a>
+    <a class="btn" href="https://github.com/ibnetahirr">GitHub</a>
+    <a class="btn" href="https://orcid.org/0009-0008-4539-4521">ORCID</a>
+    <a class="btn" href="https://www.linkedin.com/in/ibnetahirr">LinkedIn</a>
+  </div>
+  <ul class="facts">
+    <li><span>MSc</span>Computer Science, Ulster University (UK)</li>
+    <li><span>MS</span>Artificial Intelligence, CGPA 3.62/4.00</li>
+    <li><span>6+ yrs</span>Software engineering, incl. deployed LLM systems</li>
+    <li><span>2027</span>Seeking a PhD in trustworthy AI</li>
+  </ul>
+</section>
+
+<section id="research" class="band">
+  <div class="wrap">
+    <h2>Research</h2>
+    <div class="grid two">
+      <div>
+        <h3>Interests</h3>
+        <ul class="tags">
+          <li>Explainable AI: faithfulness vs plausibility</li>
+          <li>LLM-generated explanations</li>
+          <li>Robust NLP for fraud and scam detection</li>
+          <li>Evaluation under class imbalance</li>
+          <li>Human-centred AI and user trust</li>
+        </ul>
+        <p class="muted">Proposed PhD direction: measuring and improving the faithfulness of LLM explanations for high-stakes text classification, using online recruitment fraud as a testbed.</p>
+      </div>
+      <article class="card">
+        <p class="kicker">Current work</p>
+        <h3><a href="https://github.com/ibnetahirr/fake-job-posting-detection">Fake job posting detection: a corrected evaluation</a></h3>
+        <p>A re-implementation of my published experiments with a rigorous protocol: duplicate removal before splitting, a stratified held-out test set, majority-class and TF-IDF baselines, a fine-tuned RoBERTa model, and imbalance-aware metrics (macro-F1, PR-AUC). Includes an open audit of errors in the original evaluation.</p>
+        <p class="stack">Python · scikit-learn · PyTorch · Hugging Face Transformers</p>
+        <a class="link" href="https://github.com/ibnetahirr/fake-job-posting-detection">Code and notes →</a>
+      </article>
+    </div>
+
+    <h3 class="sub">Publication</h3>
+    <ol class="pubs">
+      <li>
+        <strong>Tahir, M. D.</strong>, Arslan, M., Khan, M., &amp; Saddozai, S. K. (2026). Advanced fake job posting detection using generative AI, deep learning, and large-scale natural language processing. <em>International Journal of Artificial Intelligence Engineering and Transformation</em>, 7(2), 90–99.
+        <a href="https://doi.org/10.54660/IJAIET.2026.7.2.90-99">doi:10.54660/IJAIET.2026.7.2.90-99</a>
+        <span class="note">Corrected evaluation and code: <a href="https://github.com/ibnetahirr/fake-job-posting-detection">GitHub</a></span>
+      </li>
+    </ol>
+
+    <h3 class="sub">Earlier research</h3>
+    <div class="grid two">
+      <div class="mini">
+        <p class="kicker">MSc dissertation · Ulster University · 2025</p>
+        <p>Compared CNN, attention-based BiLSTM and GRU classifiers for fraudulent job adverts, with SMOTE and GAN-based augmentation. Found that attention weights gave users unclear explanations, which motivates my research on faithful explanations.</p>
+      </div>
+      <div class="mini">
+        <p class="kicker">MS thesis · Islamia University of Bahawalpur · 2023</p>
+        <p>Unsupervised learning with Canopy Clustering on a controlled synthetic market-trend dataset, validated with silhouette score, Davies–Bouldin index and within-cluster sum of squares. Grade A.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="engineering" class="wrap">
+  <h2>Engineering</h2>
+  <p class="muted narrow">I build the systems research ideas have to survive in: real users, latency budgets and production data.</p>
+  <div class="grid three">
+    <article class="card">
+      <p class="kicker">LLM systems</p>
+      <h3>AI voice assistant</h3>
+      <p>Real-time voice assistant built on FastAPI, WebRTC and GPT with retrieval-augmented generation, responding in under 2 seconds.</p>
+      <p class="stack">FastAPI · WebRTC · OpenAI · RAG</p>
+    </article>
+    <article class="card">
+      <p class="kicker">SaaS platform</p>
+      <h3>Cloud product for 500+ users</h3>
+      <p>Full-stack platform at 99%+ uptime handling 10,000+ daily operations, with n8n and API automations that cut manual processing by 75%.</p>
+      <p class="stack">Next.js · FastAPI · PostgreSQL · Supabase · n8n</p>
+    </article>
+    <article class="card">
+      <p class="kicker">University systems</p>
+      <h3>RFID student card system</h3>
+      <p>Database and reporting for 15,000+ daily transactions, with Git-based CI/CD that cut deployment time by 40%.</p>
+      <p class="stack">SQL · CI/CD · Git</p>
+    </article>
+  </div>
+
+  <h3 class="sub">Skills</h3>
+  <div class="grid two skills">
+    <div><h4>Machine learning &amp; NLP</h4><p>Python, scikit-learn, pandas, NumPy, PyTorch, Transformers; CNN, LSTM/BiLSTM, GRU, attention, GANs; text classification; class imbalance; precision, recall, F1, ROC-AUC, PR-AUC</p></div>
+    <div><h4>LLMs</h4><p>OpenAI GPT, retrieval-augmented generation, agentic AI workflows, evaluation of model outputs</p></div>
+    <div><h4>Backend &amp; data</h4><p>FastAPI, PostgreSQL, MySQL, Supabase, REST APIs, n8n automation</p></div>
+    <div><h4>Frontend &amp; delivery</h4><p>Next.js, React, Laravel, Flutter, Git, Docker, CI/CD, Microsoft Azure</p></div>
+  </div>
+</section>
+
+<section id="experience" class="band">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <ol class="timeline">
+      <li>
+        <div class="when">Sep 2024 – present</div>
+        <div><h3>Full-Stack Software Engineer &amp; Product Builder</h3><p class="org">My Yoga Network · remote, UK</p>
+        <p>AI voice assistant with RAG; SaaS platform for 500+ users; automation across platform, CRM and content systems.</p></div>
+      </li>
+      <li>
+        <div class="when">Jul 2020 – Sep 2024</div>
+        <div><h3>Junior Programmer</h3><p class="org">The Islamia University of Bahawalpur, Pakistan</p>
+        <p>RFID student card system; CI/CD; digitised procurement with academic and administrative staff, cutting approval time from 7 days to 2; focal person for the HEC Coursera Program.</p></div>
+      </li>
+      <li>
+        <div class="when">Mar 2019 – Mar 2020</div>
+        <div><h3>Frontend Developer</h3><p class="org">Safasha Business Solutions, Pakistan</p>
+        <p>Flutter attendance app with REST APIs, reducing proxy attendance by 90%.</p></div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section id="education" class="wrap">
+  <h2>Education</h2>
+  <div class="grid two">
+    <div class="mini">
+      <p class="kicker">2024 – 2025 · United Kingdom</p>
+      <h3>MSc Computer Science and Technology with Business Development</h3>
+      <p class="org">Ulster University (QA Higher Education, Birmingham)</p>
+      <p>Commendation. Data Science and Machine Learning 76%; Big Data &amp; Infrastructure 76%.</p>
+    </div>
+    <div class="mini">
+      <p class="kicker">2021 – 2023 · Pakistan</p>
+      <h3>MS Artificial Intelligence</h3>
+      <p class="org">The Islamia University of Bahawalpur</p>
+      <p>CGPA 3.62 / 4.00. Thesis grade A. Courses in NLP, neural networks, information retrieval and research methods.</p>
+    </div>
+    <div class="mini">
+      <p class="kicker">2017 – 2019 · Pakistan</p>
+      <h3>MCS Computer Science</h3>
+      <p class="org">The Islamia University of Bahawalpur</p>
+      <p>CGPA 3.49 / 4.00.</p>
+    </div>
+    <div class="mini">
+      <p class="kicker">Certifications · 2025</p>
+      <h3>IBM AI Developer · IBM RAG and Agentic AI</h3>
+      <p class="org">IBM Professional Certificates</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="band">
+  <div class="wrap contact">
+    <h2>Contact</h2>
+    <p>I am applying for PhD positions in trustworthy and explainable AI for 2027 and welcome conversations with prospective supervisors and collaborators.</p>
+    <div class="cta">
+      <a class="btn primary" href="mailto:muhammaddawoodtahir@gmail.com">Email me</a>
+      <a class="btn" href="https://www.linkedin.com/in/ibnetahirr">LinkedIn</a>
+      <a class="btn" href="https://github.com/ibnetahirr">GitHub</a>
+      <a class="btn" href="https://orcid.org/0009-0008-4539-4521">ORCID</a>
+    </div>
+    <p class="muted small">Full CV available on request.</p>
+  </div>
+</section>
+
+</main>
+
+<footer class="wrap foot">© 2026 Muhammad Dawood Tahir</footer>
+</body>
+</html>
